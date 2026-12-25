@@ -1,0 +1,18 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"win": "2.2091",
+		"mac": "2.2091"
+	},
+	"version": "1.4.0",
+	"id": "hjfod.quick-volume-controls",
+	"name": "Quick Volume Controls",
+	"developer": "HJfod",
+	"description": "Adjust volume via Alt + Scroll Wheel!",
+	"incompatibilities": {
+		"tpdea.volume_scroll": "1.0.0"
+	},
+	"resources": {
+		"sprites": ["./screenshot.png"]
+	}
+}
